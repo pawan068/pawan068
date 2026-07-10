@@ -34,6 +34,7 @@ functional interfaces.
 
 ### Frameworks & Libraries
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
@@ -48,6 +49,9 @@ functional interfaces.
 ### Concepts
 ![REST API](https://img.shields.io/badge/RESTful_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![DOM](https://img.shields.io/badge/DOM_Manipulation-4B32C3?style=for-the-badge)
+![Auth](https://img.shields.io/badge/User_Authentication-1B1F23?style=for-the-badge)
+![Version Control](https://img.shields.io/badge/Version_Control-F05032?style=for-the-badge)
 
 ---
 
