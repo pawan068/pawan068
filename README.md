@@ -10,7 +10,7 @@ functional interfaces.
 <p align="center">
  Currently building projects with <b>React.js</b> and <b>Tailwind CSS</b><br/>
  Learning to deepen my <b>JavaScript</b> and <b>API integration</b> skills<br/>
- Ask me about <b>React, responsive design, or front-end architecture</b><br/>
+ Skilled in <b> React, responsive design, and front-end architecture <b/> <br/>
  Reach me at <b>pandeypawan686800@gmail.com</b>
 </p>
 
@@ -34,9 +34,17 @@ functional interfaces.
 
 ### Frameworks & Libraries
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+### Third-Party Libraries
+![React Router](https://img.shields.io/badge/React_Router_DOM-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white)
+![Lucide React](https://img.shields.io/badge/Lucide_React-000000?style=for-the-badge)
+![React Icons](https://img.shields.io/badge/React_Icons-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Swiper](https://img.shields.io/badge/Swiper-6332F6?style=for-the-badge&logo=swiper&logoColor=white)
+![React Slick](https://img.shields.io/badge/React_Slick-C21325?style=for-the-badge)
 
 ### UI / Design
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
