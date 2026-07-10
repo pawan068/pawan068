@@ -84,13 +84,4 @@ and a conversion-focused, mobile-first UI.
 - Techbloom on AI — TCA Training and Development
 - Information Technology Fundamentals — IBM SkillsBuild
 
----
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pawan068&show_icons=true&theme=default" alt="Pawan's GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pawan068" alt="Pawan's GitHub Streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pawan068&layout=compact" alt="Top Languages" height="165"/>
-</p>
