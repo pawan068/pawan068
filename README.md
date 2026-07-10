@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Pawan Pandey 👋</h1>
+<h1 align="center">Hi there, I'm Pawan Pandey </h1>
 <h3 align="center">Front-End Web Developer | BCA Student</h3>
 
 <p align="center">
@@ -8,10 +8,10 @@ functional interfaces.
 </p>
 
 <p align="center">
-🔭 Currently building projects with <b>React.js</b> and <b>Tailwind CSS</b><br/>
-🌱 Learning to deepen my <b>JavaScript</b> and <b>API integration</b> skills<br/>
-💬 Ask me about <b>React, responsive design, or front-end architecture</b><br/>
-📫 Reach me at <b>pandeypawan686800@gmail.com</b>
+ Currently building projects with <b>React.js</b> and <b>Tailwind CSS</b><br/>
+ Learning to deepen my <b>JavaScript</b> and <b>API integration</b> skills<br/>
+ Ask me about <b>React, responsive design, or front-end architecture</b><br/>
+ Reach me at <b>pandeypawan686800@gmail.com</b>
 </p>
 
 <p align="center">
